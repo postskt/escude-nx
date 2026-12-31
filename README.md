@@ -24,8 +24,10 @@ Game archives, story text, user saves, packaging tools and keys are excluded. Bo
 
 ## License / 使用许可
 
-[非商业同许可源码授权协议 1.0](LICENSE) · © postskt 及各贡献者
+Copyright © postskt and contributors
 
-允许非商业使用和私人修改。对外分发或提供在线服务时，必须以相同许可免费公开实际版本的完整对应源码，保留署名并标注修改。禁止商业使用。游戏资源不在授权范围内。
+SPDX-License-Identifier: AGPL-3.0-only
 
-Source available for noncommercial use only. Private modifications are allowed. Distribution or offering a hosted service requires publishing the complete corresponding source of that version under the same terms, retaining notices and identifying changes. Game assets are excluded. See [LICENSE](LICENSE) for the governing Chinese terms.
+本引擎采用 [GNU Affero 通用公共许可证第 3 版](LICENSE)（仅限第 3 版），允许商业使用和私人修改。分发时须遵守许可证中的源码提供和同许可要求。如果修改版支持通过网络远程交互，须向所有远程交互用户显著提供免费获取该版本对应源码的途径。游戏素材不在授权范围内，第三方依赖沿用各自许可。
+
+This engine is licensed under the [GNU Affero General Public License, version 3 only](LICENSE). Commercial use and private modification are permitted. Follow the source and copyleft requirements when conveying copies. If your modified version supports remote network interaction, prominently offer all users interacting with it remotely free access to its Corresponding Source. Game assets are excluded. Third-party dependencies retain their respective licenses.
