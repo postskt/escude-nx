@@ -8,3 +8,4 @@
 !/source/*.c
 !/source/*.inc
 /source/demo.h
+!/LICENSE

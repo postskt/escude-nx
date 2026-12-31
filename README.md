@@ -21,3 +21,11 @@ The NRO requires separately prepared scene data, indexes and media. A clean chec
 | base | escnx_voice/ | escnx_proc/ |
 
 Game archives, story text, user saves, packaging tools and keys are excluded. Both profiles were compile-tested. No device test was performed for this export.
+
+## License / 使用许可
+
+[非商业同许可源码授权协议 1.0](LICENSE) · © postskt 及各贡献者
+
+允许非商业使用和私人修改。对外分发或提供在线服务时，必须以相同许可免费公开实际版本的完整对应源码，保留署名并标注修改。禁止商业使用。游戏资源不在授权范围内。
+
+Source available for noncommercial use only. Private modifications are allowed. Distribution or offering a hosted service requires publishing the complete corresponding source of that version under the same terms, retaining notices and identifying changes. Game assets are excluded. See [LICENSE](LICENSE) for the governing Chinese terms.
