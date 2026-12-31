@@ -1,0 +1,10 @@
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/build.sh
+!/source/
+!/source/*.h
+!/source/*.c
+!/source/*.inc
+/source/demo.h
